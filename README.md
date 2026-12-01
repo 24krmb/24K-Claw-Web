@@ -8,6 +8,8 @@ Vite 6 + React 18 + TypeScript(strict) + Tailwind CSS + React Router + Zustand +
 
 > 未使用任何 UI 组件库，全部组件手写。
 
+![界面截图](public/images/ScreenShot.png)
+
 ## 目录结构
 
 ```
