@@ -2,7 +2,7 @@ import type { Skill } from '../types'
 
 /**
  * 「技能」菜单页的技能数据（mock）
- * 来源分类：builtin 内置（24 条）/ pack 技能包（2 条），共 26 条
+ * 来源分类：builtin 内置（37 条）/ pack 技能包（2 条），共 39 条
  */
 export const skills: Skill[] = [
 {id: 'limit-up-review',name: '打板复盘',icon: 'fa-solid fa-fire',tone: 'rose',category: 'builtin',enabled: true,description: '复盘涨停板梯队与连板高度，梳理题材主线与情绪周期位置。'},
@@ -32,5 +32,19 @@ export const skills: Skill[] = [
 {id: 'invest-pack',name: '投研工作流',icon: 'fa-solid fa-boxes-stacked',tone: 'violet',category: 'pack',enabled: true,skillCount: 6,description: '财报解析、行情采集与回测执行等投研全链路子能力。'},
 {id: 'content-pack',name: '内容创作包',icon: 'fa-solid fa-layer-group',tone: 'sky',category: 'pack',enabled: false,skillCount: 4,description: '选题、写作、排版与发布技能合集，覆盖图文创作全流程。'},
 {id: 'post-formatter',name: '社区帖子排版',icon: 'fa-regular fa-file-lines',tone: 'violet',category: 'builtin',enabled: false,description: '把任意内容排版成 24K 社区可直接发布的帖子格式。'},
-{id: 'community-poster',name: '24KRMB 社区发帖',icon: 'fa-solid fa-shield-halved',tone: 'emerald',category: 'builtin',enabled: false,description: '向 24KRMB 社区自动发帖、回帖、发布文章。'}
+{id: 'community-poster',name: '24KRMB 社区发帖',icon: 'fa-solid fa-shield-halved',tone: 'emerald',category: 'builtin',enabled: false,description: '向 24KRMB 社区自动发帖、回帖、发布文章。'},
+// ── 内置技能 · 金融向二期（来源：Develop/skills.md）──
+{id: 'adverse-selection',name: 'A股逆向选择信息不对称分析',icon: 'fa-solid fa-scale-balanced',tone: 'rose',category: 'builtin',enabled: false,description: '度量逆向选择与信息不对称程度。'},
+{id: 'transformer-factor',name: 'Transformer量化/注意力机制因子',icon: 'fa-solid fa-brain',tone: 'violet',category: 'builtin',enabled: false,description: '使用时序编码/截面编码/注意力捕获股票间关联关系，提取注意力因子。'},
+{id: 'vwap-strategy',name: 'VWAP算法/成交量加权策略',icon: 'fa-solid fa-water',tone: 'sky',category: 'builtin',enabled: false,description: '计算VWAP、分析偏离度、构建VWAP交易策略，支持VWAP突破信号及执行算法。'},
+{id: 'beta-hedge',name: 'A股Beta对冲/市场中性策略',icon: 'fa-solid fa-umbrella',tone: 'emerald',category: 'builtin',enabled: false,description: '量化构建市场中性组合；Beta计算+对冲工具+基差风险分析。'},
+{id: 'automl-quant',name: 'A股AutoML策略/自动化量化建模',icon: 'fa-solid fa-robot',tone: 'violet',category: 'builtin',enabled: false,description: '使用AutoML自动构建量化策略；自动特征工程+模型搜索+策略输出。'},
+{id: 'dominant-contract',name: '主力合约切换',icon: 'fa-solid fa-arrows-rotate',tone: 'amber',category: 'builtin',enabled: false,description: '分析各期货品种的成交量、持仓量变化、量价关系、资金流向，识别主力合约切换及异常交易信号。'},
+{id: 'futures-arbitrage',name: '期货套利分析',icon: 'fa-solid fa-code-compare',tone: 'sky',category: 'builtin',enabled: false,description: '分析跨期套利、跨品种套利、跨市场套利机会，计算价差、价差历史分位、套利成本。'},
+{id: 'futures-risk',name: '期货风险分析',icon: 'fa-solid fa-triangle-exclamation',tone: 'rose',category: 'builtin',enabled: false,description: '计算期货品种波动率、最大回撤、VaR等风险指标，分析价格跳空、涨跌停风险、流动性风险。'},
+{id: 'futures-position',name: '期货持仓分析',icon: 'fa-solid fa-ranking-star',tone: 'emerald',category: 'builtin',enabled: false,description: '获取期货品种持仓排名（前20名期货公司）、持仓结构（多头/空头）、持仓集中度，分析主力资金动向。'},
+{id: 'bank-credit',name: '银行信贷结构分析',icon: 'fa-solid fa-building-columns',tone: 'slate',category: 'builtin',enabled: false,description: '分析银行贷款投向结构（对公/零售/票据）、行业分布、区域分布、客户集中度等。'},
+{id: 'deposit-rate',name: '银行存款利率查询与对比',icon: 'fa-solid fa-percent',tone: 'sky',category: 'builtin',enabled: false,description: '获取各大银行存款挂牌利率，支持利率趋势分析和跨行对比。'},
+{id: 'interbank-market',name: '银行间市场分析',icon: 'fa-solid fa-coins',tone: 'amber',category: 'builtin',enabled: false,description: '获取Shibor、同业存单、银行间回购利率等货币市场数据，分析流动性状况。'},
+{id: 'securities-policy',name: '证券行业政策分析',icon: 'fa-solid fa-landmark',tone: 'violet',category: 'builtin',enabled: false,description: '跟踪证监会监管政策、创新业务政策、行业改革动态，分析政策对券商各业务条线的影响。'}
 ]
