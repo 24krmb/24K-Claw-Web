@@ -1,10 +1,10 @@
 # 24K-Claw-Web
 
-24K-CLAW 的 Web 前端：左侧多级菜单 + 顶部标签页 + 卡片网格。可直接复用于专属自己(团队) 的 Agent Web 。
+24K-CLAW 的 Web 前端 可直接复用于专属自己(团队) 的 Agent Web 。
 
 ## 技术栈
 
-Vite 6 + React 18 + TypeScript(strict) + Tailwind CSS + React Router + Zustand + Font Awesome（按需子集化，woff2 仅 17KB）。
+Vite 6 + React 18 + TypeScript(strict) + Tailwind CSS + React Router + Zustand + Font Awesome。
 
 > 未使用任何 UI 组件库，全部组件手写。
 
@@ -144,32 +144,6 @@ npm run preview
 - 新增菜单：在 `src/data/menu.ts` 中追加一项（含 Font Awesome 类名），路由自动按层级生成；若用到了新图标，运行 `npm run fonts:subset` 重新生成字体子集与样式
 - 新增页面：新建 `pages/XxxPage.tsx` → `WorkspacePage.tsx` 加分支 → 页面数据放 `data/`
 - 顶部标题：菜单项配 `pageTitle`；卡片网格按需复用上面两种规格之一（自适应网格用 `minmax(min(100%,320px),1fr)`）
-
-## 部署（Nginx）
-
-项目使用 `BrowserRouter`，Nginx 需要把未知路径回退到 `index.html`，否则深链接（如 `/agents/mine`）刷新会 404：
-
-```nginx
-server {
-    listen 80;
-    server_name claw.24krmb.com;
-    root /var/www/24k-claw-web/dist;
-    index index.html;
-
-    # SPA 回退：静态文件不存在时回退到 index.html
-    location / {
-        try_files $uri $uri/ /index.html;
-    }
-
-    # 带 hash 的静态资源可长缓存
-    location /assets/ {
-        expires 30d;
-        add_header Cache-Control "public, immutable";
-    }
-}
-```
-
-HTTPS 证书按现有站点方式配置即可。
 
 ## 关于我们
 

@@ -18,7 +18,7 @@ export default function TeamCard({ team }: { team: Team }) {
   const [running, setRunning] = useState(team.running)
 
   return (
-    <article className="flex flex-col rounded-xl border border-border bg-card shadow-sm transition-shadow duration-200 hover:shadow-md">
+    <article className="flex flex-col rounded-xl border border-border bg-card shadow-sm transition-shadow duration-200 hover:shadow-lg">
       <div className="flex flex-1 flex-col p-6">
         {/* 头像 + 名称 + 团队徽章 + 启停开关 */}
         <div className="flex items-start gap-4">

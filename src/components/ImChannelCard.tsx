@@ -13,7 +13,7 @@ interface ImChannelCardProps {
 export default function ImChannelCard({ channel, enabled, onToggle }: ImChannelCardProps) {
   return (
     <div
-      className={`flex flex-col rounded-xl border p-5 shadow-sm transition-shadow duration-200 hover:shadow-md ${
+      className={`flex flex-col rounded-xl border p-5 shadow-sm transition-shadow duration-200 hover:shadow-lg ${
         enabled ? TONE_CARD_TINT[channel.tone] : 'bg-card'
       }`}
     >

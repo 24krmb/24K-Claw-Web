@@ -19,7 +19,7 @@ export default function AssistantCard({ assistant }: { assistant: Assistant }) {
   const [running, setRunning] = useState(assistant.running)
 
   return (
-    <article className="flex flex-col overflow-hidden rounded-xl border border-border bg-card shadow-sm transition-shadow duration-200 hover:shadow-md">
+    <article className="flex flex-col overflow-hidden rounded-xl border border-border bg-card shadow-sm transition-shadow duration-200 hover:shadow-lg">
       <div className="flex flex-1 flex-col p-6">
         {/* 头像 + 信息 + 启停开关 */}
         <div className="flex items-start gap-4">
