@@ -4,55 +4,55 @@
 
 :root {
   /* —— 表面（浅色：白底 + 浅灰分层） —— */
-  --background: #f7f8f8; /* 页面画布 */
-  --foreground: #141516; /* 表面文字基色 */
-  --card: #ffffff; /* 卡片 / 抬升面 */
-  --card-foreground: #141516;
+  --background:#F8F8F8; /* 页面画布 */
+  --foreground: rgb(39,37,76); /* 表面文字基色 */
+  --card:rgba(255,255,255,0.8); /* 卡片 / 抬升面 */
+  --card-foreground: rgb(39,37,76);
   --popover: #ffffff; /* 浮层（下拉 / 弹层） */
-  --popover-foreground: #141516;
+  --popover-foreground: rgb(39,37,76);
   --secondary: #f3f4f5; /* 次级面 */
-  --secondary-foreground: #141516;
+  --secondary-foreground: rgb(39,37,76);
   --muted: #f3f4f5; /* 弱化面（占位 / 禁用区块） */
-  --muted-foreground: #62666d; /* 三级文字（次要说明、占位符） */
+  --muted-foreground: rgb(24,49,83); /* 三级文字（次要说明、占位符） */
   --accent: #f3f4f5; /* 强调面（hover 高亮） */
-  --accent-foreground: #141516;
-  --sidebar: #f3f4f5; /* 侧边栏面板 */
-  --sidebar-foreground: #141516;
-  --sidebar-accent: oklab(0.70053 -0.162228 0.103131 / 0.1); /* 侧边栏 hover / 激活底色 */
-  --sidebar-accent-foreground: #141516;
+  --accent-foreground: rgb(39,37,76);
+  --sidebar: #fff; /* 侧边栏面板 */
+  --sidebar-foreground: rgb(39,37,76);
+  --sidebar-accent: #f36; /* 侧边栏 hover / 激活底色 */
+  --sidebar-accent-foreground: rgb(39,37,76);
 
   /* —— 文字四级色阶 —— */
-  --content-primary: #141516; /* 标题与正文 */
+  --content-primary: rgb(39,37,76); /* 标题与正文 */
   --content-secondary: #4b5158; /* 说明文字、卡片描述 */
   --content-tertiary: #62666d; /* 元信息、时间戳 */
   --content-quaternary: #949aa1; /* 极弱信息、占位符 */
 
   /* —— 品牌与状态 —— */
-  --primary: #27bd51; /* 主色填充（按钮、徽章底） rgb(39,189,81) */
+  --primary: #f36; /* 主色填充（按钮、徽章底） rgb(39,189,81) */
   --primary-foreground: #ffffff;
   --primary-text: #1f9a42; /* 主色文字（激活态、链接） */
   --primary-hover: #22aa48; /* 主色 hover */
-  --ring: #27bd51; /* 焦点环 */
+  --ring: #f36; /* 焦点环 */
   --destructive: #d64545; /* 危险 */
   --destructive-foreground: #ffffff;
-  --success: #27bd51; /* 成功 / 运行中（与品牌主色同值，语义独立便于日后单独调整；白字对比 ≥4.5:1） */
+  --success: #f36; /* 成功 / 运行中（与品牌主色同值，语义独立便于日后单独调整；白字对比 ≥4.5:1） */
   --success-foreground: #ffffff;
   --warning: #d97706; /* 警告 */
   --warning-foreground: #ffffff;
 
   /* —— 描边 —— */
-  --border: #e6e6e6;
+  --border:#fff;
   --input: #d0d6e0;
   --sidebar-border: #e6e6e6;
-  --sidebar-primary: #27bd51;
+  --sidebar-primary: #f36;
   --sidebar-primary-foreground: #ffffff;
-  --sidebar-ring: #27bd51;
+  --sidebar-ring: #f36;
 
   /* —— 投影：浅色用品牌绿着色的柔和投影（各档透明度不同） —— */
-  --elev-sm: 0 1px 3px 0 rgb(39 189 81 / 0.08), 0 1px 2px -1px rgb(39 189 81 / 0.08);
-  --elev-md: 0 4px 6px -1px rgb(39 189 81 / 0.10), 0 2px 4px -2px rgb(39 189 81 / 0.10);
-  --elev-lg: 0 10px 15px -3px rgb(39 189 81 / 0.14), 0 4px 6px -4px rgb(39 189 81 / 0.14);
-  --elev-xl: 0 20px 25px -5px rgb(39 189 81 / 0.16), 0 8px 10px -6px rgb(39 189 81 / 0.16);
+  --elev-sm: 0 1px 3px 0 rgb(255 51 102 / 0.08), 0 1px 2px -1px rgb(255 51 102 / 0.08);
+  --elev-md: 0 4px 8px -1px rgb(255 51 102 / 0.10), 0 2px 4px -2px rgb(255 51 102 / 0.10);
+  --elev-lg: 0 10px 15px -3px rgb(255 51 102 / 0.14), 0 4px 6px -4px rgb(255 51 102 / 0.14);
+  --elev-xl: 0 20px 25px -5px rgb(255 51 102 / 0.16), 0 8px 10px -6px rgb(255 51 102 / 0.16);
 }
 
 /* 暗色模式（.dark 类挂在 html 上时生效） */
@@ -82,11 +82,11 @@
   --content-quaternary: #62666d;
 
   /* —— 品牌与状态 —— */
-  --primary: #27bd51; /* 填充与浅色同源的品牌绿 */
+  --primary: #f36; /* 填充与浅色同源的品牌绿 */
   --primary-foreground: #ffffff;
   --primary-text: #4ee082; /* 暗底上的品牌文字用亮一档，保证对比 */
   --primary-hover: #4ee082;
-  --ring: #27bd51;
+  --ring: #f36;
   --destructive: #e5484d;
   --destructive-foreground: #0b0c0e;
   --success: #4da3ff; /* 成功 / 运行中（暗底亮蓝） */
@@ -98,9 +98,9 @@
   --border: rgb(255 255 255 / 0.08);
   --input: rgb(255 255 255 / 0.08);
   --sidebar-border: rgb(255 255 255 / 0.08);
-  --sidebar-primary: #27bd51;
+  --sidebar-primary: #f36;
   --sidebar-primary-foreground: #0b0c0e;
-  --sidebar-ring: #27bd51;
+  --sidebar-ring: #f36;
 
   /* —— 投影：暗底上改为「边框即阴影」（ring 技巧），不再做颜色投影 —— */
   --elev-sm: 0 0 0 1px rgb(0 0 0 / 0.35);
