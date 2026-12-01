@@ -2,7 +2,7 @@
  * Font Awesome Free 子集（由 scripts/generate-fa-subset.mjs 生成，勿手改）
  * 重新生成：npm run fonts:subset
  * 原始字体 License：Icons CC BY 4.0 / Fonts SIL OFL 1.1 / Code MIT（Fonticons, Inc.）
- * 当前包含 144 个图标字形
+ * 当前包含 150 个图标字形
  */
 .fa{font-family:var(--fa-style-family,"Font Awesome 6 Free");font-weight:var(--fa-style,900)}.fa,.fa-brands,.fa-regular,.fa-solid,.fab,.far,.fas{-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased;display:var(--fa-display,inline-block);font-style:normal;font-variant:normal;line-height:1;text-rendering:auto}.fa-brands:before,.fa-regular:before,.fa-solid:before,.fa:before,.fab:before,.far:before,.fas:before{content:var(--fa)}.fa-classic,.fa-regular,.fa-solid,.far,.fas{font-family:"Font Awesome 6 Free"}.fa-brands,.fab{font-family:"Font Awesome 6 Brands"}.fa-solid,.fas{font-weight:900}.fa-regular,.far{font-weight:400}.fa-brands,.fab{font-weight:400}
 
@@ -14,6 +14,7 @@
 .fa-arrow-trend-up{--fa:"\e098"}
 .fa-arrow-up-from-bracket{--fa:"\e09a"}
 .fa-arrow-up-right-from-square{--fa:"\f08e"}
+.fa-arrows-rotate{--fa:"\f021"}
 .fa-asterisk{--fa:"\2a"}
 .fa-bars{--fa:"\f0c9"}
 .fa-binoculars{--fa:"\f1e5"}
@@ -28,6 +29,7 @@
 .fa-brave{--fa:"\e63c"}
 .fa-bridge{--fa:"\e4c8"}
 .fa-briefcase{--fa:"\f0b1"}
+.fa-building-columns{--fa:"\f19c"}
 .fa-calculator{--fa:"\f1ec"}
 .fa-calendar-check{--fa:"\f274"}
 .fa-calendar-days{--fa:"\f073"}
@@ -48,6 +50,7 @@
 .fa-clock{--fa:"\f017"}
 .fa-clock-rotate-left{--fa:"\f1da"}
 .fa-code{--fa:"\f121"}
+.fa-code-compare{--fa:"\e13a"}
 .fa-coins{--fa:"\f51e"}
 .fa-comment{--fa:"\f075"}
 .fa-comment-dots{--fa:"\f4ad"}
@@ -79,6 +82,7 @@
 .fa-github{--fa:"\f09b"}
 .fa-globe{--fa:"\f0ac"}
 .fa-graduation-cap{--fa:"\f19d"}
+.fa-landmark{--fa:"\f66f"}
 .fa-layer-group{--fa:"\f5fd"}
 .fa-lemon{--fa:"\f094"}
 .fa-lightbulb{--fa:"\f0eb"}
@@ -141,6 +145,7 @@
 .fa-trash-can{--fa:"\f2ed"}
 .fa-triangle-exclamation{--fa:"\f071"}
 .fa-trophy{--fa:"\f091"}
+.fa-umbrella{--fa:"\f0e9"}
 .fa-upload{--fa:"\f093"}
 .fa-user-group{--fa:"\f500"}
 .fa-users{--fa:"\f0c0"}
@@ -148,6 +153,7 @@
 .fa-volume-high{--fa:"\f028"}
 .fa-wallet{--fa:"\f555"}
 .fa-wand-magic-sparkles{--fa:"\e2ca"}
+.fa-water{--fa:"\f773"}
 .fa-wave-square{--fa:"\f83e"}
 .fa-weixin{--fa:"\f1d7"}
 .fa-whatsapp{--fa:"\f232"}
