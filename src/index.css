@@ -6,7 +6,7 @@
   /* —— 表面（浅色：白底 + 浅灰分层） —— */
   --background:#F8F8F8; /* 页面画布 */
   --foreground: rgb(39,37,76); /* 表面文字基色 */
-  --card:rgba(255,255,255,0.8); /* 卡片 / 抬升面 */
+  --card:rgb(255,255,255); /* 卡片 / 抬升面 */
   --card-foreground: rgb(39,37,76);
   --popover: #ffffff; /* 浮层（下拉 / 弹层） */
   --popover-foreground: rgb(39,37,76);
@@ -44,7 +44,7 @@
   --border:#fff;
   --input: #d0d6e0;
   --sidebar-border: #e6e6e6;
-  --sidebar-primary: #f36;
+  --sidebar-primary:var(--primary);
   --sidebar-primary-foreground: #ffffff;
   --sidebar-ring: #f36;
 
@@ -82,14 +82,14 @@
   --content-quaternary: #62666d;
 
   /* —— 品牌与状态 —— */
-  --primary: #f36; /* 填充与浅色同源的品牌色 */
+  --primary:rgb(244, 209, 180); /* 填充与浅色同源的品牌色 */
   --primary-foreground: #ffffff;
   --primary-text: #ff6b92; /* 暗底上的品牌文字用亮一档，保证对比 */
   --primary-hover: #ff6b92;
   --ring: #f36;
   --destructive: #e5484d;
   --destructive-foreground: #0b0c0e;
-  --success: #4da3ff; /* 成功 / 运行中（暗底亮蓝） */
+  --success:var(--primary); /* 成功 / 运行中（暗底亮蓝） */
   --success-foreground: #06110c;
   --warning: #f0a020;
   --warning-foreground: #16100a;
@@ -98,7 +98,7 @@
   --border: rgb(255 255 255 / 0.08);
   --input: rgb(255 255 255 / 0.08);
   --sidebar-border: rgb(255 255 255 / 0.08);
-  --sidebar-primary: #f36;
+  --sidebar-primary:var(--primary);
   --sidebar-primary-foreground: #0b0c0e;
   --sidebar-ring: #f36;
 
