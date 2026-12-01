@@ -28,14 +28,14 @@
   --content-quaternary: #949aa1; /* 极弱信息、占位符 */
 
   /* —— 品牌与状态 —— */
-  --primary: #f36; /* 主色填充（按钮、徽章底） rgb(39,189,81) */
+  --primary: #f36; /* 主色填充（按钮、徽章底） rgb(255,51,102) */
   --primary-foreground: #ffffff;
-  --primary-text: #1f9a42; /* 主色文字（激活态、链接） */
-  --primary-hover: #22aa48; /* 主色 hover */
+  --primary-text:var(--primary); /* 主色文字（激活态、链接） */
+  --primary-hover: #e62e5b; /* 主色 hover（比 #f36 深一档） */
   --ring: #f36; /* 焦点环 */
   --destructive: #d64545; /* 危险 */
   --destructive-foreground: #ffffff;
-  --success: #f36; /* 成功 / 运行中（与品牌主色同值，语义独立便于日后单独调整；白字对比 ≥4.5:1） */
+  --success: rgba(255,51,102,.8); /* 成功 / 运行中（与品牌主色同值，语义独立便于日后单独调整；白字对比 ≥4.5:1） */
   --success-foreground: #ffffff;
   --warning: #d97706; /* 警告 */
   --warning-foreground: #ffffff;
@@ -48,7 +48,7 @@
   --sidebar-primary-foreground: #ffffff;
   --sidebar-ring: #f36;
 
-  /* —— 投影：浅色用品牌绿着色的柔和投影（各档透明度不同） —— */
+  /* —— 投影：浅色用品牌色着色的柔和投影（各档透明度不同） —— */
   --elev-sm: 0 1px 3px 0 rgb(255 51 102 / 0.08), 0 1px 2px -1px rgb(255 51 102 / 0.08);
   --elev-md: 0 4px 8px -1px rgb(255 51 102 / 0.10), 0 2px 4px -2px rgb(255 51 102 / 0.10);
   --elev-lg: 0 10px 15px -3px rgb(255 51 102 / 0.14), 0 4px 6px -4px rgb(255 51 102 / 0.14);
@@ -82,10 +82,10 @@
   --content-quaternary: #62666d;
 
   /* —— 品牌与状态 —— */
-  --primary: #f36; /* 填充与浅色同源的品牌绿 */
+  --primary: #f36; /* 填充与浅色同源的品牌色 */
   --primary-foreground: #ffffff;
-  --primary-text: #4ee082; /* 暗底上的品牌文字用亮一档，保证对比 */
-  --primary-hover: #4ee082;
+  --primary-text: #ff6b92; /* 暗底上的品牌文字用亮一档，保证对比 */
+  --primary-hover: #ff6b92;
   --ring: #f36;
   --destructive: #e5484d;
   --destructive-foreground: #0b0c0e;
