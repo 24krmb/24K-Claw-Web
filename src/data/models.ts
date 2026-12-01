@@ -31,8 +31,8 @@ export const models: Model[] = [
 {id: 'browser-native-tts',name: 'Browser Native',icon: 'fa-solid fa-volume-high',tone: 'cyan',category: 'stt-tts',enabled: false},
 {id: 'xiaomi-mimo-stt',name: 'Xiaomi MiMo STT',icon: 'fa-solid fa-microphone-lines',tone: 'rose',category: 'stt-tts',enabled: false},
 {id: 'xiaomi-mimo-tts',name: 'Xiaomi MiMo TTS',icon: 'fa-solid fa-volume-high',tone: 'rose',category: 'stt-tts',enabled: false},
-{id: 'openai-tts',name: 'OpenAI TTS',icon: 'fa-solid fa-volume-high',tone: 'slate',category: 'stt-tts',enabled: true},
-{id: 'tencent-asr-tts',name: 'Tencent ASR + TTS',icon: 'fa-solid fa-wave-square',tone: 'blue',category: 'stt-tts',enabled: false},
+{id: 'openai-tts',name: 'OpenAI TTS',logo: '/images/models/openai.svg',category: 'stt-tts',enabled: true},
+{id: 'tencent-asr-tts',name: 'Tencent ASR + TTS',logo: '/images/models/tencent.svg',category: 'stt-tts',enabled: false},
 {id: 'qwen-asr-tts',name: 'Qwen ASR + TTS',logo: '/images/models/qwen.svg',category: 'stt-tts',enabled: true},
 // ── Embedding（12 条）──
 {id: 'bge-small-zh',name: 'bge-small-zh',icon: 'fa-solid fa-vector-square',tone: 'slate',category: 'embedding',enabled: true},
@@ -44,13 +44,13 @@ export const models: Model[] = [
 {id: 'all-minilm-l6-v2',name: 'all-MiniLM-L6-v2',icon: 'fa-solid fa-vector-square',tone: 'sky',category: 'embedding',enabled: true},
 {id: 'multilingual-minilm-l',name: 'multilingual-MiniLM-L',icon: 'fa-solid fa-vector-square',tone: 'sky',category: 'embedding',enabled: true},
 {id: 'multilingual-e5-large',name: 'multilingual-e5-large',icon: 'fa-solid fa-vector-square',tone: 'sky',category: 'embedding',enabled: true},
-{id: 'jina-embeddings-v2-base-zh',name: 'jina-embeddings-v2-base-zh',icon: 'fa-solid fa-vector-square',tone: 'violet',category: 'embedding',enabled: true},
-{id: 'jina-embeddings-v2-base-en',name: 'jina-embeddings-v2-base-en',icon: 'fa-solid fa-vector-square',tone: 'violet',category: 'embedding',enabled: false},
-{id: 'jina-embeddings-v2-small-en',name: 'jina-embeddings-v2-small-en',icon: 'fa-solid fa-vector-square',tone: 'violet',category: 'embedding',enabled: false},
+{id: 'jina-embeddings-v2-base-zh',name: 'jina-embeddings-v2-base-zh',logo: '/images/models/jina.svg',category: 'embedding',enabled: true},
+{id: 'jina-embeddings-v2-base-en',name: 'jina-embeddings-v2-base-en',logo: '/images/models/jina.svg',category: 'embedding',enabled: false},
+{id: 'jina-embeddings-v2-small-en',name: 'jina-embeddings-v2-small-en',logo: '/images/models/jina.svg',category: 'embedding',enabled: false},
 // ── System One（3 条）──
 {id: 'jev',name: 'Jev',logo: '/images/models/jev.webp',category: 'system',enabled: true},
 {id: 'laya',name: 'Laya',logo: '/images/models/laya.webp',category: 'system',enabled: false},
-{id: 'microsoft-decision',name: 'Microsoft Decision',logo: '/images/models/Microsoft.png',category: 'system',enabled: false},
+{id: 'microsoft-decision',name: 'Microsoft Decision',logo: '/images/models/microsoft.svg',category: 'system',enabled: false},
 // ── Search（4 条）──
 {id: 'tavily',name: 'Tavily',logo: '/images/models/tavily.svg',category: 'search',enabled: true},
 {id: 'brave-search',name: 'Brave Search',icon: 'fa-brands fa-brave',tone: 'orange',category: 'search',enabled: false},
